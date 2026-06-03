@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Môi trường ảo (Virtual Environments)
+.venv/
+venv/
+env/
+
+# File mô hình AI / Dữ liệu nặng (Tránh đẩy lên làm đầy bộ nhớ)
+*.h5
+*.hdf5
+*.tflite
+*.pb
+dataset/
+logs/
+
+# OS generated files (File rác của hệ điều hành)
+.DS_Store
+Thumbs.db
